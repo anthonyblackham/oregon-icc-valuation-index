@@ -14,6 +14,15 @@ Static site: `index.html`, `style.css`, `app.js`, and `data/`:
 `build_data.py` regenerates `data/` from the project's section GeoJSON and NARA join
 (`ICC_PROJECT=/path/to/project python3 build_data.py`; needs shapely).
 
+`sources/` holds the material behind it, for reference (the site doesn't load it):
+
+- the six railroad index maps that each section's `source_map` names
+- `oregon_valuation_sections.geojson`: the 79 sections before simplification, with how each line was drawn and which
+  track guides it followed
+- `RG134 RR Val Maps Finding Aid 2015-05-07.csv`: NARA's finding aid to the RG 134 valuation maps, nationwide
+
+`build_data.py` also reads the NARA join table and the interurban draft, which aren't included.
+
 Geometry is index-level: approximate stations snapped to known track. Track guides: © OpenStreetMap
 contributors (ODbL), ODOT TransGIS rail network, and Forgotten Lands, Places and Transit
 "Abandoned & Out-of-Service Railroad Lines" (non-commercial use with attribution).
