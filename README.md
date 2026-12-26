@@ -16,7 +16,7 @@ Static site: `index.html`, `style.css`, `app.js`, and `data/`:
 
 `sources/` holds the material behind it, for reference (the site doesn't load it):
 
-- the six railroad index maps that each section's `source_map` names
+- the railroad index maps: the five that the sections' `source_map` cites, and Southern Pacific's 1964 one
 - `oregon_valuation_sections.geojson`: the 79 sections before simplification, with how each line was drawn and which
   track guides it followed
 - `RG134 RR Val Maps Finding Aid 2015-05-07.csv`: NARA's finding aid to the RG 134 valuation maps, nationwide
